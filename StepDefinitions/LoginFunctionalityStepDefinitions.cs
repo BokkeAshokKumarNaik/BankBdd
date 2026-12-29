@@ -56,7 +56,11 @@ namespace BankBdd.StepDefinitions
                 "Login error message was not displayed.");
         }
 
- 
 
-    }
+
+        Assert.That(errorMessage, Is.Not.Empty,
+                "Login error message was not displayed.");
+        
+
+}
 }
